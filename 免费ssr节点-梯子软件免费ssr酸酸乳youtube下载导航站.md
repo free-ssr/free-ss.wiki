@@ -13,24 +13,28 @@ PC端教程：
 
 进入某个节点页面（节点有时效，可能过一段时间无法使用，本站会长期更新，但不保证能很及时，如有发现不能用了，请留言提醒。）
 
-![](https://www.sstooler.com/wp-content/uploads/2019/06/6db59c96d60a13a920d739-768x278.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/%E5%85%8D%E8%B4%B9ss_%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91_%E7%9C%8B18%E7%A6%81_%E6%95%B0%E5%AD%97%E8%B4%A7%E5%B8%81%E6%80%8E%E4%B9%88%E6%8A%95%E8%B5%84-768x393.jpg)
 
 [Windows版的shadowsocksR下载](https://github.com/tkk1234/test1/raw/master/ShadowsocksR-win-4.9.2.zip)
 
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/d3cd4907c50aed4b4cf936.jpg)
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/50808af14dd3eae3e2d235.jpg)
+
 解压后把小飞机图标发送到桌面方便以后打开。按下图点击“二维码扫描”（如果“服务器负载均衡”前有勾，请去掉，否则影响网速）
 
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/5ecac17d93708b84ce3e37-768x341.jpg)
+
 他就自动把此节点的二维码中包含的账户密码信息自动填入软件里，点击确定即可。
 
 如此，你就可以欢快的开始科学上网了！
 
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/4374a9950790c5dcaadf58-768x362.jpg)
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/48379b69c0b1350e9a6316-768x333.jpg)
+
 注意，“系统代理模式 ”选项里有全局和PAC模式.
 
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/dc596d5f82cbb4f56b2451.jpg)
+
 全局模式意思是无论你访问国内还是国外，它都给你走国外的服务器再访问国内， 所以你访问国内网站就比较慢了，但访问国外的速度就快了。
 
 PAC模式就是智能代理，国内就自动国内，碰到上不去的网站就自动切换为科学上网模式的节点帮你出去。
@@ -42,10 +46,13 @@ PAC模式就是智能代理，国内就自动国内，碰到上不去的网站�
 PC端右击右下角小飞机图标“服务器”-“编辑服务器”查看节点的信息
 
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/736e7446c201e5500db925.jpg)
+
 建议手动输入节点信息，测试下来扫码和从剪切板输入地址的方法根本不行。
 
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/8fa1b150a13abe65f9b874.jpg)
-[ssr安卓的下载地址](https://github.com/shadowsocks/shadowsocks-android/releases/download/v2.2.2/shadowsocks-nightly-2.2.2.apk) 这里给的是比较老的版本，因为老版本没广告：）
+
+[ssr安卓的下载地址](https://github.com/shadowsocks/shadowsocks-android/releases/download/v2.2.2/shadowsocks-nightly-2.2.2.apk) 
+这里给的是比较老的版本，因为老版本没广告：）
 
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/af85be3a181023b9f21c54.jpg)
 
