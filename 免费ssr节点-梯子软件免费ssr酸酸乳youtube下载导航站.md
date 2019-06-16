@@ -5,7 +5,7 @@
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/c2f98970967cfa277be292.jpg)
 
 免费SSR节点如何科学上网
-什么是免费ssr节点或免费ssr账号？ 梯子软件怎么科学上网？有些已经会的给个[ssr安卓的下载地址（老版本无广告）](https://github.com/shadowsocks/shadowsocks-android/releases/download/v2.2.2/shadowsocks-nightly-2.2.2.apk)（老版本无广告）。
+什么是免费ssr节点或免费ssr账号？ 梯子软件怎么科学上网？有些已经会的给个[ssr安卓的下载地址（老版本无广告）](https://github.com/shadowsocks/shadowsocks-android/releases/download/v2.2.2/shadowsocks-nightly-2.2.2.apk)。
 
 著名的梯子软件ssr全称shadowsocksrocket（某大神开发的科学上网工具），为了不让这个名字那么敏感，广大网民发挥了集体智慧，取名ssr-酸酸乳，实在佩服。说白了就是科学上网的。有了它，你就能youtube，进行youtube下载，用谷歌google，18禁成人在线播放小电影（详情看这里），看国外网站，查国外资料论文，做跨境电商，外贸，扩展自己的知识面，还能为将来可能的出国留学做好坚实的理论基础。 如果你同时又是区块链金融数字货币的初学者并想投资数字货币获得客观的睡后收入，实现财务自由，却不知道怎么买在哪里买，那么这也是你必须要过的一关。
 
