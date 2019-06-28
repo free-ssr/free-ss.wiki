@@ -1,5 +1,3 @@
-[免费ssr节点-梯子软件免费ssr酸酸乳youtube下载导航站（DNS已被污染，有fq条件的需开启后才能进）](https://www.sstooler.com)
-
 免费ssr节点，梯子软件，酸酸乳，免费ssr，ssr安卓，ssr软件下载，充分满足跨境电商，youtube下载，科学上网，数字货币交易平台，成人在线播放，区块链怎么赚钱等各种需要。如果想长久稳定使用，还是建议60 个国家/地区的 5548台服务器，中文界面，支持苹果，安卓，PC用户，安全、私密地访问互联网，最重要的是超级便宜，另有30天退款保证，极度舒适。 **[注册付费账户（自带超级优惠券）](http://tinyurl.com/y3l96qae)**，俗话说付费的才是精华，免费的也能凑活着用，看你需求了。
 
 ![](https://www.sstooler.com/wp-content/uploads/2019/06/c2f98970967cfa277be292.jpg)
@@ -13,23 +11,25 @@ PC端教程：
 
 进入日本或美国节点页面（节点有时效，可能过一段时间无法使用，本站会长期更新，但不保证能很及时，如有发现不能用了，请留言提醒。）
 
-![](https://www.sstooler.com/wp-content/uploads/2019/06/%E5%85%8D%E8%B4%B9ss_%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91_%E7%9C%8B18%E7%A6%81_%E6%95%B0%E5%AD%97%E8%B4%A7%E5%B8%81%E6%80%8E%E4%B9%88%E6%8A%95%E8%B5%84-768x393.jpg)
+![](http://i2.tiimg.com/692179/882d9d0471b18e02.jpg)
 
 [Windows版的shadowsocksR下载](https://github.com/tkk1234/test1/raw/master/ShadowsocksR-win-4.9.2.zip)
 
-![](https://www.sstooler.com/wp-content/uploads/2019/06/d3cd4907c50aed4b4cf936.jpg)
-![](https://www.sstooler.com/wp-content/uploads/2019/06/50808af14dd3eae3e2d235.jpg)
+![](http://i2.tiimg.com/692179/4b0d8c54e37685d4.jpg)
+
+![](http://i2.tiimg.com/692179/14cec15df60aec79.jpg)
 
 解压后把小飞机图标发送到桌面方便以后打开。按下图点击“二维码扫描”（如果“服务器负载均衡”前有勾，请去掉，否则影响网速）
 
-![](https://www.sstooler.com/wp-content/uploads/2019/06/5ecac17d93708b84ce3e37-768x341.jpg)
+![](http://i2.tiimg.com/692179/a8bd2005892aa02d.jpg)
 
 他就自动把此节点的二维码中包含的账户密码信息自动填入软件里，点击确定即可。
 
 如此，你就可以欢快的开始科学上网了！
 
-![](https://www.sstooler.com/wp-content/uploads/2019/06/4374a9950790c5dcaadf58-768x362.jpg)
-![](https://www.sstooler.com/wp-content/uploads/2019/06/48379b69c0b1350e9a6316-768x333.jpg)
+![](http://i2.tiimg.com/692179/0b5123ca166d7ab2.jpg)
+
+![](http://i2.tiimg.com/692179/53efd2d604b9940d.jpg)
 
 注意，“系统代理模式 ”选项里有全局和PAC模式.
 
