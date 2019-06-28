@@ -44,7 +44,7 @@ PAC模式就是智能代理，国内就自动国内，碰到上不去的网站�
 如果碰到国外有些网站还是打不开或者速度慢，很有可能你用了PAC模式（PAC清单里没有你要访问的国外网站），换成全局模式就可以了。
 
 ## 如何切换节点？
-![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ssr节点_科学上网_数字货币怎么投资55_sstooler.com_.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/如何科学上网.jpg)
 
 
 安卓手机端教程：
