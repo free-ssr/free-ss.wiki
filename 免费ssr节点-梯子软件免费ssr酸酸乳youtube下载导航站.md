@@ -11,50 +11,56 @@ PC端教程：
 
 进入日本或美国节点页面（节点有时效，可能过一段时间无法使用，本站会长期更新，但不保证能很及时，如有发现不能用了，请留言提醒。）
 
-![](http://i2.tiimg.com/692179/882d9d0471b18e02.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/日本节点1.jpg)
 
-[Windows版的shadowsocksR下载](https://github.com/tkk1234/test1/raw/master/ShadowsocksR-win-4.9.2.zip)
+[下载Windows版的shadowsocksR](https://github.com/tkk1234/test1/raw/master/ShadowsocksR-win-4.9.2.zip)
 
-![](http://i2.tiimg.com/692179/4b0d8c54e37685d4.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ssr节点_科学上网_数字货币怎么投资1_sstooler.com_.jpg)
 
-![](http://i2.tiimg.com/692179/14cec15df60aec79.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ssr节点_科学上网_数字货币怎么投资2_sstooler.com_.jpg)
 
 解压后把小飞机图标发送到桌面方便以后打开。按下图点击“二维码扫描”（如果“服务器负载均衡”前有勾，请去掉，否则影响网速）
 
-![](http://i2.tiimg.com/692179/a8bd2005892aa02d.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ssr节点_科学上网_数字货币怎么投资3_sstooler.com_.jpg)
 
 他就自动把此节点的二维码中包含的账户密码信息自动填入软件里，点击确定即可。
 
 如此，你就可以欢快的开始科学上网了！
 
-![](http://i2.tiimg.com/692179/0b5123ca166d7ab2.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ss_科学上网_看18禁_数字货币怎么投资1-2.jpg)
 
-![](http://i2.tiimg.com/692179/53efd2d604b9940d.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ss_科学上网_看18禁_数字货币怎么投资1-1.jpg)
 
-注意，“系统代理模式 ”选项里有全局和PAC模式.
+注意，“系统代理模式 ”选项里有全局和PAC模式，还有直连模式。
 
-![](https://www.sstooler.com/wp-content/uploads/2019/06/dc596d5f82cbb4f56b2451.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ssr节点_科学上网_数字货币怎么投资4_sstooler.com_.jpg)
 
 全局模式意思是无论你访问国内还是国外，它都给你走国外的服务器再访问国内， 所以你访问国内网站就比较慢了，但访问国外的速度就快了。
 
 PAC模式就是智能代理，国内就自动国内，碰到上不去的网站就自动切换为科学上网模式的节点帮你出去。
 
+直连模式就是等于关闭软件的代理功能。
+
 如果碰到国外有些网站还是打不开或者速度慢，很有可能你用了PAC模式（PAC清单里没有你要访问的国外网站），换成全局模式就可以了。
+
+## 如何切换节点？
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ssr节点_科学上网_数字货币怎么投资55_sstooler.com_.jpg)
+
 
 安卓手机端教程：
 
 PC端右击右下角小飞机图标“服务器”-“编辑服务器”查看节点的信息
 
-![](https://www.sstooler.com/wp-content/uploads/2019/06/736e7446c201e5500db925.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ssr节点_科学上网_数字货币怎么投资5_sstooler.com_.jpg)
 
-建议手动输入节点信息，测试下来扫码和从剪切板输入地址的方法根本不行。
+## 建议手动输入节点信息，测试下来扫码和从剪切板输入地址的方法根本不行。
 
-![](https://www.sstooler.com/wp-content/uploads/2019/06/8fa1b150a13abe65f9b874.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ssr节点_科学上网_数字货币怎么投资6_sstooler.com_.jpg)
 
 [ssr安卓的下载地址](https://github.com/shadowsocks/shadowsocks-android/releases/download/v2.2.2/shadowsocks-nightly-2.2.2.apk) 
 这里给的是比较老的版本，因为老版本没广告：）
 
-![](https://www.sstooler.com/wp-content/uploads/2019/06/af85be3a181023b9f21c54.jpg)
+![](https://www.sstooler.com/wp-content/uploads/2019/06/免费ssr节点_科学上网_数字货币怎么投资8_sstooler.com_.jpg)
 
 
 
