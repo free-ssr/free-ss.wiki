@@ -1,3 +1,3 @@
-## [注册付费账户（自带超级优惠券）](https://rebrand.ly/paypay)
+## [注册付费账户（自带超级优惠券）](http://bit.ly/paidssr)
 
 ![美国节点1](http://i2.tiimg.com/692179/89dc05a7a83f333d.jpg) 
