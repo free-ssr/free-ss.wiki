@@ -1,1 +1,1 @@
-Welcome to the free-ss wiki!
+**# 请看右边→_→**
