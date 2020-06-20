@@ -1,8 +1,8 @@
 油管youtube怎么上？youtube怎么赚钱？免费ssr节点，梯子软件，酸酸乳，免费ssr，ssr安卓，ssr软件下载，充分满足跨境电商，youtube下载，科学上网，数字货币交易平台，成人在线播放，区块链怎么赚钱等各种需要。
 
-*上不了Telegram的，可以在这里下中文版的Telegram：www.biyong.sg 
+*上不了Telegram的，先在这里下中文手机app版的Telegram：www.biyong.sg 后复制此频道链接： https://t.me/sstooler 在手机中打开添加频道 
 
-[**[然后点击此链接加入此Telegram频道]**](https://t.me/sstooler) 俗话说付费的才是精华，免费的也能凑活着用，看你需求了。
+[**[已经装了PC版Telegram的直接点击此链接加入频道]**](https://t.me/sstooler) 俗话说付费的才是精华，免费的也能凑活着用，看你需求了。
 
 著名的梯子软件ssr全称shadowsocksrocket（某大神开发的科学上网工具），为了不让这个名字那么敏感，广大网民发挥了集体智慧，取名ssr-酸酸乳，实在佩服。说白了就是科学上网的。有了它，你就能youtube，进行youtube下载，用谷歌google，18禁成人在线播放小电影，看国外网站，查国外资料论文，做跨境电商，外贸，扩展自己的知识面，还能为将来可能的出国留学做好坚实的理论基础。 如果你同时想在youtube/油管赚钱获得睡后收入，实现财务自由，却不知道怎么上，那么这也是你必须要过的一关。
 
