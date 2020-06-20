@@ -1,1 +1,1 @@
-# 如需稳定安全的请看右边→_→
+# [高质量Youtube赚钱/油管赚钱创业频道](https://www.youtube.com/channel/UCFFY8-2c-eRV4GVkVtmVIkA)
