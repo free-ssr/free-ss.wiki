@@ -1,6 +1,6 @@
 ## **youtube视频到底如何下载？教你一个非常强大的网站：distillvideo.com 在里面输入youtube的地址就可以解析出来了，有最高1080p（无音频），720p，还有单独音轨下载，字幕都可以下，蛮方便的。**
 
-# [最强且价格非常实惠的翻墙工具VPN](shorturl.at/mIKS0)
+# [**推荐！还有特别折扣！**最强且价格非常实惠的翻墙工具VPN](https://rebrand.ly/gogovpn)
 
 # [最新Wordpress建站流程（详细完整版）](https://github.com/free-ssr/free-ss/wiki/Wordpress%E5%BB%BA%E7%AB%99%E6%B5%81%E7%A8%8B%EF%BC%88%E8%AF%A6%E7%BB%86%E5%AE%8C%E6%95%B4%E7%89%88%EF%BC%89)
 
